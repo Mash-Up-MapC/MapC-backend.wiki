@@ -1,1 +1,1 @@
-수정사항이 있으시면 oplnm102@gmail.com로 연락주세요
+수정사항이 있으시면 oplnm102@gmail.com 또는 ueong777@gmail.com 로 연락주세요.
