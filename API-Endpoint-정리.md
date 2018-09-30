@@ -160,7 +160,7 @@
 ---
 ---
 
-#### 코스 리스트 조회
+#### 코스의 관광지 리스트 더보기
 #### Get - BASEURL/courses/{course_Id}/{page} - (courses/1/0)
 
 - Content-Type : application/json
